@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "captured_at_tpe": "05:21",
+  "images": [
+    {
+      "screen": "market-flow",
+      "file": "posts/2026-12-14_market-flow.jpg",
+      "data_date": "2026-12-11",
+      "width": 702,
+      "height": 1253,
+      "check": "pass"
+    },
+    {
+      "screen": "today-env",
+      "file": "posts/2026-12-14_today-env.jpg",
+      "data_date": "2026-12-11",
+      "width": 702,
+      "height": 546,
+      "check": "pass"
+    },
+    {
+      "screen": "leveraged-numbers",
+      "file": "posts/2026-12-14_leveraged-numbers.jpg",
+      "data_date": null,
+      "width": 586,
+      "height": 498,
+      "check": "pass"
+    }
+  ],
+  "skipped": [
+    {
+      "screen": "overview-first-card",
+      "reason": "卡片是展開狀態，高度超過一個視窗，且卡內帶有不能入鏡的區塊，裁不出乾淨的一張"
+    }
+  ]
+}

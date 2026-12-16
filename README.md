@@ -6,3 +6,4 @@ Public images used in SteadyGo's own social posts (screenshots of the SteadyGo a
 - `test/`: pipeline test images.
 
 Only images cleared for publishing are stored here. Not investment advice.
+- `snacklings/YYYY-MM-DD_<dish>.jpg`: dish illustrations for Snacklings social posts (Navitide Labs), placed here so Buffer can fetch them by URL. Original illustrations, no app screenshots.

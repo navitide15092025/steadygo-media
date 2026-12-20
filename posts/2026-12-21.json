@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-21",
+  "captured_at_tpe": "07:18",
+  "images": [
+    {
+      "screen": "market-flow",
+      "file": "posts/2026-12-21_market-flow.jpg",
+      "data_date": "2026-12-18",
+      "width": 530,
+      "height": 944,
+      "check": "pass"
+    },
+    {
+      "screen": "leveraged-numbers",
+      "file": "posts/2026-12-21_leveraged-numbers.jpg",
+      "data_date": null,
+      "width": 586,
+      "height": 496,
+      "check": "pass"
+    }
+  ],
+  "skipped": [
+    {
+      "screen": "overview-first-card",
+      "reason": "資料未更新（卡上是前一個交易日的收盤資料），且頁面有新手導覽浮層"
+    },
+    {
+      "screen": "today-env",
+      "reason": "資料未更新（頁面顯示最新交易日資料整理中）"
+    }
+  ]
+}

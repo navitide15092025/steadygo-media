@@ -1,36 +1,12 @@
 {
   "date": "2026-12-22",
-  "captured_at_tpe": "05:45",
+  "captured_at_tpe": "05:52",
   "images": [
-    {
-      "screen": "market-flow",
-      "file": "posts/2026-12-22_market-flow.jpg",
-      "data_date": "2026-12-21",
-      "width": 530,
-      "height": 943,
-      "check": "pass"
-    },
-    {
-      "screen": "today-env",
-      "file": "posts/2026-12-22_today-env.jpg",
-      "data_date": "2026-12-21",
-      "width": 702,
-      "height": 546,
-      "check": "pass"
-    },
-    {
-      "screen": "leveraged-numbers",
-      "file": "posts/2026-12-22_leveraged-numbers.jpg",
-      "data_date": null,
-      "width": 586,
-      "height": 496,
-      "check": "pass"
-    }
+    {"screen": "market-flow", "file": "posts/2026-12-22_market-flow.jpg", "data_date": "2026-12-21", "width": 530, "height": 943, "check": "pass"},
+    {"screen": "today-env", "file": "posts/2026-12-22_today-env.jpg", "data_date": "2026-12-21", "width": 702, "height": 546, "check": "pass"},
+    {"screen": "leveraged-numbers", "file": "posts/2026-12-22_leveraged-numbers.jpg", "data_date": null, "width": 586, "height": 494, "check": "pass"}
   ],
   "skipped": [
-    {
-      "screen": "overview-first-card",
-      "reason": "卡片是展開狀態，高度超過一個視窗，且卡內帶有不能入鏡的區塊，裁不出乾淨的一張"
-    }
+    {"screen": "overview-first-card", "reason": "卡片是展開狀態，高度超過視窗上限，且卡內帶有不能入鏡的區塊，裁不出乾淨的一張"}
   ]
 }

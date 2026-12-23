@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-24",
+  "captured_at_tpe": "05:25",
+  "images": [
+    {"screen": "overview-first-card", "file": "posts/2026-12-24_overview-first-card.jpg", "data_date": "2026-12-23", "width": 633, "height": 1043, "check": "pass"},
+    {"screen": "market-flow", "file": "posts/2026-12-24_market-flow.jpg", "data_date": "2026-12-23", "width": 538, "height": 946, "check": "pass"},
+    {"screen": "today-env", "file": "posts/2026-12-24_today-env.jpg", "data_date": "2026-12-23", "width": 714, "height": 556, "check": "pass"},
+    {"screen": "leveraged-numbers", "file": "posts/2026-12-24_leveraged-numbers.jpg", "data_date": null, "width": 586, "height": 498, "check": "pass"}
+  ],
+  "skipped": []
+}

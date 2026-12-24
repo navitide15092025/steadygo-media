@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-25",
+  "captured_at_tpe": "05:24",
+  "images": [
+    {"screen": "overview-first-card", "file": "posts/2026-12-25_overview-first-card.jpg", "data_date": "2026-12-24", "width": 530, "height": 929, "check": "pass"},
+    {"screen": "today-env", "file": "posts/2026-12-25_today-env.jpg", "data_date": "2026-12-24", "width": 702, "height": 546, "check": "pass"},
+    {"screen": "leveraged-numbers", "file": "posts/2026-12-25_leveraged-numbers.jpg", "data_date": null, "width": 586, "height": 498, "check": "pass"}
+  ],
+  "skipped": [
+    {"screen": "market-flow", "reason": "卡片的明細區是展開的，整張比可用畫面高，放不下"}
+  ]
+}
